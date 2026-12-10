@@ -12,6 +12,15 @@ Header always set X-Permitted-Cross-Domain-Policies "none"
 Header always unset X-Powered-By
 </IfModule>
 
+# Standalone awareness tools contain their own scripts, styles and recorded audio.
+# Permit embedded audio here while preventing remote resources and data uploads.
+<IfModule mod_headers.c>
+<FilesMatch "^(phishing-broll-demo|security-induction)\.html$">
+Header always set Content-Security-Policy "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src blob: data:; font-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'"
+Header always set Referrer-Policy "no-referrer"
+</FilesMatch>
+</IfModule>
+
 <IfModule mod_rewrite.c>
 RewriteEngine On
 

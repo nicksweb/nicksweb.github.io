@@ -69,4 +69,6 @@ My focus remains helping businesses, schools, charities and community organisati
 
 I want the tracker and these articles to help people make their next improvement, at a scale they can manage. I've also written a [short introduction to SMB1001]({{ '/posts/smb1001-practical-cyber-security-business-boards/' | relative_url }}) for owners and boards looking for a practical place to start.
 
+For something to try with your team, I've also put together [two free browser-based cyber awareness tools]({{ '/posts/free-cyber-awareness-tools-regional-queensland-businesses/' | relative_url }}): a phishing demonstration and a Cyber Safety Induction with practical scenarios and a final check.
+
 *Updated on 10 December 2026 with Guardian reporting and regional store photographs. Investigations and reported figures may change. Header photograph by [Philipp Katzenberger](https://unsplash.com/@fantasyflip) on [Unsplash](https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ), used for illustration. The three Woolworths photographs were supplied for this update.*
