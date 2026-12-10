@@ -25,3 +25,13 @@ Sources are linked next to the relevant claims in each draft. Prefer the company
 - SMB1001: algoleague, Unsplash photo `4L3XYF8wt7w`; existing asset `assets/images/algoleague-4L3XYF8wt7w-unsplash-unsplash-cultural-differences-technology-usage.jpg`.
 
 Both assets were visually inspected. The second source URL's descriptive slug says “two women”, but the draft uses the neutral visual description “two people”. No affiliation, breach involvement or certification is implied by either photograph.
+
+## Follow-up enrichment, 10 December 2026
+
+The user requested publication of an enriched incident update using their supplied Guardian excerpts and three regional Woolworths photographs.
+
+- Added attribution to Luca Ittimani, Nick Visser and Josh Taylor and linked the [original Guardian report](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day). The additions summarise the supplied passages about the summer warning, precautionary shutdowns and the differing accounts of Australia Post's notification timeline.
+- Used [NAB's own statement](https://www.nab.com.au/news/nab-updates/service-disruption-update) to distinguish its denial-of-service outage from a confirmed data breach.
+- Inspected all three supplied photographs. Captions describe visible handwritten signs and stickers without identifying a particular store, photographer or failed internal system. The user's description provides the regional and incident context.
+- Renamed the supplied files to `woolworths-back-to-basics-img-5174.jpg`, `woolworths-back-to-basics-img-5175.jpg` and `woolworths-back-to-basics-img-5176.jpg`. Image bytes are unchanged; the existing orientation metadata is preserved. These store photographs have separate supplied-image credits from the Unsplash header image.
+- Added lazy loading, intrinsic display dimensions and a responsive layout, with the two portrait photographs side by side on wider screens.

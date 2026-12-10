@@ -1,8 +1,9 @@
 ---
 title: "A busy November, a difficult December, and the purpose of NQ Cyber Watch"
-description: "A brief NQ Cyber Watch update on recent Australian cyber incidents, the reported numbers, and practical lessons for our regional communities."
+description: "An NQ Cyber Watch update on Australian cyber incidents, regional Woolworths shopping disruption, and practical lessons for businesses and communities."
 keywords: [NQ Cyber Watch, November 2026 cyber incidents, Woolworths cyber incident, Bunnings data breach, regional cyber security]
 date: 2026-12-10 12:00:00 +1000
+last_modified_at: 2026-12-10 22:42:06 +1000
 categories: [Cyber Security]
 tags: [cyber-security, north-queensland-cyber-watch, data-breach, small-business]
 cyber_regions: [townsville, cairns, mackay, charters-towers]
@@ -28,6 +29,38 @@ For those of us shopping, working and running businesses locally, these are some
 - **Australia Post, 8 December:** reporting of the company's disclosure put the exposure at approximately **five million customers**, alongside employment information for **335,000 current and former staff**. [ABC's report](https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284).
 - **Bunnings, 10 December:** parent company Wesfarmers said initial investigations indicated about **70,000 customer and supplier records** had been accessed, including names, email addresses and sometimes phone numbers. Its businesses remained operational. [Wesfarmers' 10 December cyber security update](https://www.wesfarmers.com.au/investor-centre/company-performance-news/asx-announcements?year=2026).
 
+The broader picture is still developing. In their [10 December Guardian report](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day), Luca Ittimani, Nick Visser and Josh Taylor described at least 15 companies reporting breaches, following November incidents involving organisations including Flight Centre and Cabcharge. That headline count needs to be read alongside each organisation's own account of what happened.
+
+One distinction matters here: **an unavailable service does not automatically mean stolen information**. The Guardian reported that Chemist Warehouse briefly closed its website for proactive maintenance before restoring it that evening. Separately, [NAB said its 9 December outage was a denial-of-service attack](https://www.nab.com.au/news/nab-updates/service-disruption-update), which overwhelmed its services with traffic. The bank said services had been restored and there was no evidence customer accounts or data had been compromised.
+
+Cybersecurity minister Tony Burke warned in the Guardian report that the pace of attacks would increase over summer. He backed businesses putting **“security over service”** by taking vulnerable systems offline quickly. I think that is an important point for local businesses too. A temporary shutdown can be a responsible decision, even when it makes life difficult for customers. Having a way to explain the interruption and keep essential work moving should be part of the preparation. [Read the Guardian's reporting](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day).
+
+Closer to home, the photographs below show what shoppers are seeing in a regional Woolworths during the disruption: handwritten produce signs and individual price stickers on groceries. There is something very familiar about going back to pen and paper, but it also brings the story down to the shop floor, where staff are keeping things moving and customers are trying to get their shopping done.
+
+<figure class="my-4">
+  <img src="{{ '/assets/images/woolworths-back-to-basics-img-5174.jpg' | relative_url }}" alt="Cucumbers and cherry tomatoes displayed with handwritten yellow price signs in a Woolworths produce section." width="4032" height="3024" loading="lazy" class="w-100 normal">
+  <figcaption class="text-muted small">Handwritten prices beside the produce display. Regional store photograph supplied for this update.</figcaption>
+</figure>
+
+<div class="row g-3 my-4">
+  <div class="col-md-6">
+    <figure>
+      <img src="{{ '/assets/images/woolworths-back-to-basics-img-5175.jpg' | relative_url }}" alt="Packs of small carrots carrying individual handwritten yellow price stickers." width="3024" height="4032" loading="lazy" class="w-100 normal">
+      <figcaption class="text-muted small">Individual handwritten stickers on packs of carrots.</figcaption>
+    </figure>
+  </div>
+  <div class="col-md-6">
+    <figure>
+      <img src="{{ '/assets/images/woolworths-back-to-basics-img-5176.jpg' | relative_url }}" alt="Groceries in a shopping trolley, including prepared meals and dairy snacks with handwritten price stickers." width="3024" height="4032" loading="lazy" class="w-100 normal">
+      <figcaption class="text-muted small">The same manual pricing visible on groceries in a shopping trolley.</figcaption>
+    </figure>
+  </div>
+</div>
+
+The photographs show the manual labels; they don't establish which store systems were affected. For me, the practical question is whether an organisation has a workable fallback when its usual tools are unavailable, and whether staff know how to use it.
+
+There is also a communication lesson in the Australia Post response. The [Guardian reported](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day) that Australia Post identified its breach on 4 December and announced it publicly four days later. Anthony Albanese criticised learning about it through news coverage. Communications minister Anika Wells defended the priority given to containing the risk, while chief executive Paul Graham said Australia Post had first worked to establish the impact on individuals. For a business or community organisation, I would take that as a reason to plan communications alongside the technical response: who needs to hear from us, what can we confirm, and when will we update them again?
+
 For me, these events underline how much sits behind a familiar shopfront: customer accounts, loyalty programs, supplier portals and staff systems. Shared services can spread disruption across brands. That does not establish that these incidents share an attacker or an entry point, or that every database is connected.
 
 These organisations serve our region, but I haven't treated every national headline as a reason for another NQ Cyber Watch entry. I want this resource to remain useful to the communities I'm connected with. A national retailer having a local store does not tell us how many local people were affected.
@@ -36,4 +69,4 @@ My focus remains helping businesses, schools, charities and community organisati
 
 I want the tracker and these articles to help people make their next improvement, at a scale they can manage. I've also written a [short introduction to SMB1001]({{ '/posts/smb1001-practical-cyber-security-business-boards/' | relative_url }}) for owners and boards looking for a practical place to start.
 
-*Information checked on 10 December 2026; investigations and reported figures may change. File photograph by [Philipp Katzenberger](https://unsplash.com/@fantasyflip) on [Unsplash](https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ), used for illustration.*
+*Updated on 10 December 2026 with Guardian reporting and regional store photographs. Investigations and reported figures may change. Header photograph by [Philipp Katzenberger](https://unsplash.com/@fantasyflip) on [Unsplash](https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ), used for illustration. The three Woolworths photographs were supplied for this update.*
