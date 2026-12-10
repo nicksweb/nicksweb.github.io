@@ -1,9 +1,9 @@
 ---
 title: "A busy November, a difficult December, and the purpose of NQ Cyber Watch"
-description: "An NQ Cyber Watch update on Australian cyber incidents, regional Woolworths shopping disruption, and practical lessons for businesses and communities."
+description: "An NQ Cyber Watch update on November–December cyber incidents, ABC's 10 December rolling coverage, regional Woolworths disruption and practical lessons."
 keywords: [NQ Cyber Watch, November 2026 cyber incidents, Woolworths cyber incident, Bunnings data breach, regional cyber security]
 date: 2026-12-10 12:00:00 +1000
-last_modified_at: 2026-12-10 22:42:06 +1000
+last_modified_at: 2026-12-10 23:07:20 +1000
 categories: [Cyber Security]
 tags: [cyber-security, north-queensland-cyber-watch, data-breach, small-business]
 cyber_regions: [townsville, cairns, mackay, charters-towers]
@@ -35,7 +35,43 @@ One distinction matters here: **an unavailable service does not automatically me
 
 Cybersecurity minister Tony Burke warned in the Guardian report that the pace of attacks would increase over summer. He backed businesses putting **“security over service”** by taking vulnerable systems offline quickly. I think that is an important point for local businesses too. A temporary shutdown can be a responsible decision, even when it makes life difficult for customers. Having a way to explain the interruption and keep essential work moving should be part of the preparation. [Read the Guardian's reporting](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day).
 
-Closer to home, the photographs below show what shoppers are seeing in a regional Woolworths during the disruption: handwritten produce signs and individual price stickers on groceries. There is something very familiar about going back to pen and paper, but it also brings the story down to the shop floor, where staff are keeping things moving and customers are trying to get their shopping done.
+## The ABC's 10 December coverage
+
+By 10 December, the ABC was running [live coverage of the cyber incidents and service disruptions](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302). Seeing so many familiar names together brought home just how much there was to follow. These were **reports and updates gathered on one day**; the attacks themselves did not all happen that day.
+
+Alongside Woolworths, NAB, Australia Post and Bunnings, the ABC covered:
+
+- **4WD Supacentre:** a temporary website shutdown and possible exposure of customer information, including payment details.
+- **Estia Health:** unauthorised access, with the extent of the affected information still being assessed.
+- **McPherson's:** disrupted online orders following a cyber incident.
+- **TFE Hotels:** an incident involving possible exposure of customer data.
+- **Albury Wodonga Health:** an ongoing investigation into unauthorised access to patient information.
+- **Retail Zoo / Boost Juice:** a loyalty-program supplier incident affecting about **15,000 customers**.
+- **Crown Resorts:** a provider breach affecting approximately **10,000 guests**.
+- **The Abnormal Beauty Company / DECIEM:** customer information exposed through reviews provider Bazaarvoice in an incident dated **24 November**.
+
+These details come from the [ABC's rolling report](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302), with investigations at different stages. A confirmed incident, possible exposure and a completed assessment of stolen information are different things.
+
+<figure class="my-4">
+  <a href="https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302">
+    <img src="{{ '/assets/images/abc-cyber-attacks-live-recap-2026-12-10.png' | relative_url }}" alt="ABC News live-blog headline and recap covering Australian cyber incidents, service shutdowns and a Microsoft vulnerability on 10 December 2026." width="1651" height="1280" loading="lazy" class="w-100 normal">
+  </a>
+  <figcaption class="text-muted small">ABC News' 10 December rolling coverage, captured for this update. Screenshot: ABC News. The recap brings together announcements and developments, rather than establishing a shared attack date or cause. <a href="https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302">Read the original coverage</a>.</figcaption>
+</figure>
+
+Closer to home, the ABC's later **Queensland Department of Justice** update attributed the incident to phishing and human error, according to the minister, while the information affected remained under investigation. [ABC's coverage](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302).
+
+The Microsoft warning also deserves a precise description. The [ACSC's 10 December alert](https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework) concerned **CVE-2026-142748**, affecting ASP.NET applications on .NET Framework hosted through **Internet Information Services (IIS)**. It reported active exploitation in Australia and urged affected organisations to patch, restart servers and check for signs of compromise. Microsoft's newer .NET and ASP.NET Core platforms were not affected by this particular flaw. [Microsoft's 8 December update](https://learn.microsoft.com/en-us/dotnet/framework/release-notes/2026/12-08-december-cumulative-update) included the fix. For a business owner, the useful question is whether your provider has checked the systems you depend on and confirmed the required work is complete.
+
+The coverage extended beyond Australia: **Singapore's Changi Airport** reported stolen information relating to **1.7 million passengers**, with flight operations continuing. That was separate from Wesfarmers' Bunnings disclosure. [ABC's report](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302).
+
+For me, the supplier incidents are another reason to ask where our information goes after we collect it. A loyalty program, reviews platform or booking service may hold customer details on a business's behalf. Knowing those relationships matters when someone needs to work out who has been affected and who should contact them.
+
+## What disruption looks like in our region
+
+There was some recovery news too. Woolworths had restored some supply-chain systems and adjusted delivery schedules, but online shopping and home delivery remained unavailable in its evening update. [ABC's Woolworths update](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302). Restoring distribution-centre operations does not necessarily mean customer delivery services are back.
+
+The photographs below show what shoppers are seeing in a regional Woolworths during the disruption: handwritten produce signs and individual price stickers on groceries. There is something very familiar about going back to pen and paper, but it also brings the story down to the shop floor, where staff are keeping things moving and customers are trying to get their shopping done.
 
 <figure class="my-4">
   <img src="{{ '/assets/images/woolworths-back-to-basics-img-5174.jpg' | relative_url }}" alt="Cucumbers and cherry tomatoes displayed with handwritten yellow price signs in a Woolworths produce section." width="4032" height="3024" loading="lazy" class="w-100 normal">
@@ -71,4 +107,4 @@ I want the tracker and these articles to help people make their next improvement
 
 For something to try with your team, I've also put together [two free browser-based cyber awareness tools]({{ '/posts/free-cyber-awareness-tools-regional-queensland-businesses/' | relative_url }}): a phishing demonstration and a Cyber Safety Induction with practical scenarios and a final check.
 
-*Updated on 10 December 2026 with Guardian reporting and regional store photographs. Investigations and reported figures may change. Header photograph by [Philipp Katzenberger](https://unsplash.com/@fantasyflip) on [Unsplash](https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ), used for illustration. The three Woolworths photographs were supplied for this update.*
+*Updated on 10 December 2026 with ABC rolling coverage, the ACSC's Microsoft alert, Guardian reporting and regional store photographs. Investigations and reported figures may change. Header photograph by [Philipp Katzenberger](https://unsplash.com/@fantasyflip) on [Unsplash](https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ), used for illustration. The three Woolworths photographs were supplied for this update; the ABC screenshot is credited above.*

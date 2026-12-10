@@ -35,3 +35,11 @@ The user requested publication of an enriched incident update using their suppli
 - Inspected all three supplied photographs. Captions describe visible handwritten signs and stickers without identifying a particular store, photographer or failed internal system. The user's description provides the regional and incident context.
 - Renamed the supplied files to `woolworths-back-to-basics-img-5174.jpg`, `woolworths-back-to-basics-img-5175.jpg` and `woolworths-back-to-basics-img-5176.jpg`. Image bytes are unchanged; the existing orientation metadata is preserved. These store photographs have separate supplied-image credits from the Unsplash header image.
 - Added lazy loading, intrinsic display dimensions and a responsive layout, with the two portrait photographs side by side on wider screens.
+
+## ABC rolling coverage addition
+
+Added the user's requested [ABC live report](https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302) to the published update. The article distinguishes the day of reporting from the dates of the underlying incidents and keeps uncertain exposure separate from confirmed findings. Existing incident totals are not summed. The supplier discussion remains a general lesson, without assigning a shared cause.
+
+Read the [ACSC alert](https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework) and [Microsoft release notes](https://learn.microsoft.com/en-us/dotnet/framework/release-notes/2026/12-08-december-cumulative-update) for the technical paragraph. The ACSC page was retrieved directly after the web reader returned an internal error.
+
+The supplied screenshot was visible in the conversation but had no accessible local image file. Captured the same ABC headline and expanded recap in Chromium instead, without altering its content. The article identifies it as a fresh capture of ABC coverage, credits ABC News and links to the original page. The image is responsive, lazy-loaded and has descriptive alternative text.
