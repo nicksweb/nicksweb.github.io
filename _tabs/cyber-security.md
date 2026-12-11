@@ -36,6 +36,7 @@ You can also [read the full Cyber Watch series](/tags/north-queensland-cyber-wat
 
 ## Practical resources for organisations
 
+- [My WIN News interview: cyber security and fake IT support calls](/posts/win-news-cyber-security-townsville-it-support-scams/) includes the 11 December 2026 broadcast and a practical checklist for verifying unexpected support requests.
 - [Practical cyber security for small organisations](/posts/practical-cyber-security-for-small-organisations/) starts with changes a small team can understand and maintain.
 - [The CIA Triad](/posts/cia-triad-foundations-of-cyber-security/) explains confidentiality, integrity and availability, including why an outage matters even when no data is reported stolen.
 - [Identity and access management](/posts/asset-security-identity-access-management/) looks at who can reach your information and systems.

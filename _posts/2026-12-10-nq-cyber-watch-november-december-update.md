@@ -3,7 +3,7 @@ title: "A busy November, a difficult December, and the purpose of NQ Cyber Watch
 description: "An NQ Cyber Watch update on November–December cyber incidents, ABC's 10 December rolling coverage, regional Woolworths disruption and practical lessons."
 keywords: [NQ Cyber Watch, November 2026 cyber incidents, Woolworths cyber incident, Bunnings data breach, regional cyber security]
 date: 2026-12-10 12:00:00 +1000
-last_modified_at: 2026-12-10 23:07:20 +1000
+last_modified_at: 2026-12-11 19:00:00 +1000
 categories: [Cyber Security]
 tags: [cyber-security, north-queensland-cyber-watch, data-breach, small-business]
 cyber_regions: [townsville, cairns, mackay, charters-towers]
@@ -14,6 +14,8 @@ image:
 ---
 
 It's been a little while since I've posted an update here, but I've continued operating the [regional cyber incident tracker]({{ '/cyber-security/incident-tracker/' | relative_url }}). November was a huge month to follow, and December has already brought more difficult news for Australian organisations and the people who rely on them.
+
+**Follow-up, 11 December:** I spoke with WIN News about the Queensland Department of Justice incident. [Watch the report and read my advice on verifying unexpected IT support calls](/posts/win-news-cyber-security-townsville-it-support-scams/). The roundup below remains a snapshot of information available on 10 December.
 
 We entered November following the **21 October PHP security emergency**. PHP powers many websites, and urgent fixes prompted precautionary shutdowns. Examples included [Cloudways' website and management platform](https://www.cloudways.com/blog/php2shell/) and [Wikimedia's Toolforge and Cloud VPS services](https://phabricator.wikimedia.org/T441908). Those shutdowns were protective responses; being offline did not, by itself, mean a service had been breached.
 

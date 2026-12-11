@@ -15,6 +15,10 @@ For interview requests, background questions or speaking enquiries, [contact me]
 
 [View the profile photograph](/assets/images/nos24.jpg). Please confirm permission and credit with me before publication.
 
+## Media appearances
+
+**WIN News, Regional Queensland — 11 December 2026:** interviewed by Harry Attiwill about cyber security following the Queensland Department of Justice incident, with practical advice on suspicious communications and urgent requests. [Watch the report and read my companion article](/posts/win-news-cyber-security-townsville-it-support-scams/). Original reporting and production: WIN Television.
+
 ## Short biography
 
 Nicholas “Nick” O'Sullivan is a Townsville-based IT and cyber security professional with more than 17 years of experience across small business, education and community organisations. His work spans infrastructure, cloud platforms, identity, governance and practical technology leadership. He writes North Queensland Cyber Watch and researches regional cyber incidents, training and careers. Nick holds a Graduate Diploma of Information Technology (Networking) with Distinction from Central Queensland University and a Bachelor of Multimedia Journalism from James Cook University. He is an ACS Certified Technologist and provides independent technology and security advice through Suburban Australia and its specialist service, Suburban Secure, in Townsville.
