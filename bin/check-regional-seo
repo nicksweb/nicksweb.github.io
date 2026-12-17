@@ -54,9 +54,9 @@ end
 
 home = document('/')
 consulting = document('/consulting/')
-assert(home.at_css('title').text.include?('Nicholas “Nick”'), 'Homepage identity title')
-assert(consulting.at_css('title').text.include?('Cyber Security Consultant Townsville'), 'Commercial title')
-assert(consulting.at_css('h1').text == 'Cyber Security & IT Consulting in Townsville', 'Consulting H1')
+assert(home.at_css('title').text.include?("Nick O'Sullivan"), 'Homepage identity title')
+assert(consulting.at_css('title').text.include?('IT Consultant Townsville'), 'Commercial title')
+assert(consulting.at_css('h1').text == 'IT consulting in Townsville', 'Consulting H1')
 %w[/ /about/ /media/].each do |path|
   profile = structured(document(path)).find { |node| node['@type'] == 'ProfilePage' }
   assert(profile && profile.dig('mainEntity', '@id') == PERSON, "Profile identity: #{path}")
