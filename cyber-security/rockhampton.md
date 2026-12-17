@@ -43,7 +43,7 @@ For employers, a project can be a way to build capability if it is properly supe
 
 ## What the public incident record can and cannot tell us
 
-The [Regional Queensland Cyber Security Incident Tracker](/cyber-security/incident-tracker/) currently draws on the Cyber Watch articles published on this site. The initial collection does not contain a Rockhampton-specific incident entry. That says something about the coverage of this collection, not the absence of incidents in Central Queensland.
+The [Regional Queensland Cyber Security Incident Tracker](/cyber-security/incident-tracker/) currently draws on the Cyber Watch articles published on this site. The initial collection does not contain a Rockhampton-specific incident entry. Since 17 December 2026 it has included [Hearing Australia](/cyber-security/incident-tracker/#hearing-australia), a national hearing provider with a centre in Berserker, Rockhampton. That entry records an unconfirmed leak-site claim that names no centre, so it is not evidence of a Rockhampton incident. That says something about the coverage of this collection, not the absence of incidents in Central Queensland.
 
 I would rather leave that gap visible than fill it with an unrelated national headline or an allegation presented as fact. A useful addition needs a public source, a clear regional connection and a careful account of what has actually been confirmed. [Corrections and source suggestions are welcome](/consulting/#contact-nick).
 

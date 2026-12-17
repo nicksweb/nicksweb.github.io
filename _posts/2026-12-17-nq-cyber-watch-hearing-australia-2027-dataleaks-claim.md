@@ -1,10 +1,10 @@
 ---
-title: "North Queensland Cyber Watch: 2027 Dataleaks names Hearing Australia, which runs centres in Townsville, Cairns and Mackay"
-description: "The extortion group 2027 Dataleaks has listed Hearing Australia on its leak site, claiming appointment, voucher and children's clinical records. Hearing Australia has not confirmed an incident. What is known, what is only claimed, and what clients and families in North Queensland should do."
-keywords: [Hearing Australia data breach, Hearing Australia cyber attack claim, 2027 Dataleaks, Hearing Australia Townsville, Hearing Australia Cairns, Hearing Australia Mackay, Hearing Services Program voucher scam, children's hearing records, North Queensland Cyber Watch, healthcare data extortion, OAIC notifiable data breach]
+title: "North Queensland Cyber Watch: 2027 Dataleaks names Hearing Australia, which runs centres in Townsville, Cairns, Mackay and Rockhampton"
+description: "The extortion group 2027 Dataleaks has listed Hearing Australia on its leak site, claiming appointment, voucher and children's clinical records. Hearing Australia has not confirmed an incident. What is known, what is only claimed, and what clients and families in North and Central Queensland should do."
+keywords: [Hearing Australia data breach, Hearing Australia cyber attack claim, 2027 Dataleaks, Hearing Australia Townsville, Hearing Australia Cairns, Hearing Australia Mackay, Hearing Australia Rockhampton, Hearing Services Program voucher scam, children's hearing records, North Queensland Cyber Watch, healthcare data extortion, OAIC notifiable data breach]
 date: 2026-12-17 07:30:00 +1000
 categories: [Cyber Security]
-cyber_regions: [townsville, cairns, mackay]
+cyber_regions: [townsville, cairns, mackay, rockhampton]
 tags: [cyber-security, north-queensland-cyber-watch, ransomware, healthcare]
 image:
   path: /assets/images/hearing-aid-clinic-records-claim-townsville-cairns-mackay.jpg
@@ -13,39 +13,40 @@ image:
 
 The extortion group **2027 Dataleaks** has named **Hearing Australia** on its leak site. The listing was [recorded by ransomware.live](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"} at 19:22 UTC on 16 December 2026, which was 5:22 am on 17 December in Queensland. This entry in the North Queensland Cyber Watch series looks at what that does and does not tell us.
 
-**This is a claim by a criminal group. Hearing Australia has not confirmed a breach, and nothing public establishes that any client's information has been taken.** Hearing Australia is a national, government-established hearing provider. It is here because it runs hearing centres in Townsville, Cairns and Mackay, and because the group's claim includes records about children.
+**This is a claim by a criminal group. Hearing Australia has not confirmed a breach, and nothing public establishes that any client's information has been taken.** Hearing Australia is a national, government-established hearing provider. It is here because it runs hearing centres in Townsville, Cairns, Mackay and Rockhampton, and because the group's claim includes records about children.
 
 *Photo by [Mark Paton](https://unsplash.com/@mark0polo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText){:target="_blank" rel="noopener noreferrer"} on [Unsplash](https://unsplash.com/photos/person-wearing-silver-framed-eyeglasses-bmzkW_nN0pQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText){:target="_blank" rel="noopener noreferrer"}.*
 
 ## What has been reported
 
-The [ransomware.live record](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"} lists the victim by its website, hearing.com.au, in the healthcare sector in Australia. It gives no ransom amount or data size, and its estimated attack date is simply the day of the listing. Ransomware.live describes 2027 Dataleaks as a [new group whose claims "should be treated with caution until independently verified"](https://www.ransomware.live/group/2027%20dataleaks){:target="_blank" rel="noopener noreferrer"}.
+The [ransomware.live record](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"} lists the victim by its website, hearing.com.au, in the healthcare sector in Australia. It gives no ransom amount or data size beyond the group's claim of an archive of 6,458 files, and its estimated attack date is simply the day of the listing. Ransomware.live describes 2027 Dataleaks as a [new group whose claims "should be treated with caution until independently verified"](https://www.ransomware.live/group/2027%20dataleaks){:target="_blank" rel="noopener noreferrer"}.
 
 The group's post, [as recorded by ransomware.live](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"}, claims an archive of appointment exports and voucher records, which it says connect clients to particular hearing centres, appointment times, contact details and hearing-service funding. It also claims clinical reports about children and a workbook of account details for hearing sites. The group's text ends with ["Status: Published"](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"}, but [BreachNews reported](https://breachnews.com/breaches/hearing-australia-2027-dataleaks-leak-claim/){:target="_blank" rel="noopener noreferrer"} that the entry on the leak site itself was not yet marked as published and showed a countdown that would put the group's deadline around 26 December. BreachNews said it had not seen or downloaded any of the data. None of this has been verified, and the post does not name any centre, city or state.
 
 [SOCRadar's ransomware tracker](https://ransomware.socradar.io/victims?search=hearing){:target="_blank" rel="noopener noreferrer"} has the same listing, with the status "Claimed". That is a second tracker reading the same leak-site post, not independent confirmation. When I checked, [SOCRadar showed Hearing Australia](https://ransomware.socradar.io/victims?search=hearing){:target="_blank" rel="noopener noreferrer"} as one of a batch of new 2027 Dataleaks listings recorded within minutes of each other.
 
-When I checked early on the morning of 17 December 2026 (about 6:00 am AEST), there was no incident notice on [Hearing Australia's homepage](https://www.hearing.com.au/){:target="_blank" rel="noopener noreferrer"} or its [news and articles page](https://www.hearing.com.au/news-and-articles){:target="_blank" rel="noopener noreferrer"}, and there was still none when I checked again at about 7:30 am. I found no matching entry on [CyberStack](https://www.cyberstack.org/){:target="_blank" rel="noopener noreferrer"} or [Webber Insurance's Australian data breach list](https://www.webberinsurance.com.au/data-breaches-list){:target="_blank" rel="noopener noreferrer"}. The only coverage I found was [BreachNews](https://breachnews.com/breaches/hearing-australia-2027-dataleaks-leak-claim/){:target="_blank" rel="noopener noreferrer"}, which also said Hearing Australia had not issued a public statement. The listing is only hours old, so that may change quickly.
+When I checked early on the morning of 17 December 2026 (about 6:00 am AEST), there was no incident notice on [Hearing Australia's homepage](https://www.hearing.com.au/){:target="_blank" rel="noopener noreferrer"} or its [news and articles page](https://www.hearing.com.au/news-and-articles){:target="_blank" rel="noopener noreferrer"}, and there was still none when I checked again at about 7:30 am and about 12:20 pm. I found no matching entry on [CyberStack](https://www.cyberstack.org/){:target="_blank" rel="noopener noreferrer"} or [Webber Insurance's Australian data breach list](https://www.webberinsurance.com.au/data-breaches-list){:target="_blank" rel="noopener noreferrer"}. The only coverage I found was [BreachNews](https://breachnews.com/breaches/hearing-australia-2027-dataleaks-leak-claim/){:target="_blank" rel="noopener noreferrer"}, which also said Hearing Australia had not issued a public statement. The listing is only hours old, so that may change quickly.
 
-## Why this is a North Queensland story
+## Why this is a North and Central Queensland story
 
 Hearing Australia says it has provided hearing care [since 1947](https://www.hearing.com.au/about-hearing-australia/our-story){:target="_blank" rel="noopener noreferrer"} and is the nation's largest provider of government-funded hearing services for children, young adults up to the age of 26, eligible Aboriginal and Torres Strait Islander people, pensioners and veterans. It describes [over 180 permanent locations and hundreds of visiting sites](https://www.hearing.com.au/about-hearing-australia/our-story){:target="_blank" rel="noopener noreferrer"} across Australia. Its [privacy policy](https://www.hearing.com.au/privacy-policy){:target="_blank" rel="noopener noreferrer"} says it handles personal information under the Privacy Act and its establishing legislation, the *Australian Hearing Services Act 1991*.
 
-The national health services directory lists Hearing Australia centres in our region:
+The national health services directory lists Hearing Australia centres in North Queensland and in Rockhampton, Central Queensland:
 
 - **Townsville:** [Shop 2, 24–28 Ross River Road, Mundingburra](https://www.healthdirect.gov.au/australian-health-services/healthcare-service/mundingburra-4812-qld/hearing-australia-townsville/hearing-clinic/bbcda817-d656-c1f1-2f38-eb43ffa909b8){:target="_blank" rel="noopener noreferrer"}.
 - **Cairns:** [95 Sheridan Street, Cairns City](https://www.healthdirect.gov.au/australian-health-services/healthcare-service/cairns-city-4870-qld/hearing-australia-cairns/hearing-clinic/67c3659d-a11e-79df-0886-e2b6f9323b36){:target="_blank" rel="noopener noreferrer"}.
 - **Mackay:** [7 Gregory Street, Mackay](https://www.healthdirect.gov.au/australian-health-services/healthcare-service/mackay-4740-qld/hearing-australia-mackay/hearing-clinic/eb6a17a6-db72-da0f-029d-60ace1f0ce57){:target="_blank" rel="noopener noreferrer"}.
+- **Rockhampton:** [Metro Centre, Unit 6, 235–239 Musgrave Street, Berserker](https://www.healthdirect.gov.au/australian-health-services/healthcare-service/berserker-4701-qld/hearing-australia-rockhampton/hearing-clinic/58db8b81-1bbc-2a58-d445-1666039a8f28){:target="_blank" rel="noopener noreferrer"}.
 
-That is the whole basis for including this entry. The [group's post](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"} talks about a national network and does not say which centres its records relate to, so **whether anyone in North Queensland is involved is not known**.
+That is the whole basis for including this entry. The [group's post](https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M){:target="_blank" rel="noopener noreferrer"} talks about a national network and does not say which centres its records relate to, so **whether anyone in North or Central Queensland is involved is not known**.
 
 ## What is reported, claimed and still unknown
 
 As with the [Calvary Christian College listing]({% post_url 2026-11-05-nq-cyber-watch-calvary-christian-college-qilin-ransomware-claim %}) earlier in this series, it helps to keep three categories apart.
 
-- **Reported:** 2027 Dataleaks has named Hearing Australia on its leak site, and ransomware.live and SOCRadar recorded the listing on 16 December 2026 (UTC). Hearing Australia runs centres in Townsville, Cairns and Mackay.
+- **Reported:** 2027 Dataleaks has named Hearing Australia on its leak site, and ransomware.live and SOCRadar recorded the listing on 16 December 2026 (UTC). Hearing Australia runs centres in Townsville, Cairns, Mackay and Rockhampton.
 - **Claimed by the group:** that it holds, and will publish, appointment and voucher records, clinical reports about children, and account details for hearing sites, all connected to Hearing Australia.
-- **Not established publicly:** whether the claim is genuine; whether any data came from Hearing Australia's own systems, a supplier or a partner; which centres, states and how many people are involved; whether North Queensland clients are among them; when any access happened; whether any systems were affected; and whether Hearing Australia is aware of the claim or has notified anyone.
+- **Not established publicly:** whether the claim is genuine; whether any data came from Hearing Australia's own systems, a supplier or a partner; which centres, states and how many people are involved; whether North or Central Queensland clients are among them; when any access happened; whether any systems were affected; and whether Hearing Australia is aware of the claim or has notified anyone.
 
 If Hearing Australia makes a statement, its account should take precedence over anything inferred from the leak-site post.
 
@@ -65,7 +66,7 @@ A record that links a name to a hearing centre, an appointment time and a fundin
 
 ## What Hearing Australia clients and families should do
 
-If you or your child use, or have used, a Hearing Australia centre in Townsville, Cairns, Mackay or anywhere else, there is no confirmed reason for alarm yet. Sensible precautions in the meantime:
+If you or your child use, or have used, a Hearing Australia centre in Townsville, Cairns, Mackay, Rockhampton or anywhere else, there is no confirmed reason for alarm yet. Sensible precautions in the meantime:
 
 - **Keep your appointments.** A leak-site claim is not a reason to stop care or skip a fitting.
 - **Treat unexpected messages about appointments, vouchers, hearing aid repairs, batteries, payments or a "data breach" with caution**, whether they arrive by text, email, phone or relay call.
@@ -75,7 +76,7 @@ If you or your child use, or have used, a Hearing Australia centre in Townsville
 - **If anyone contacts you threatening to reveal your or your child's health information, do not pay or engage.** Report it to police through [ReportCyber](https://www.cyber.gov.au/report-and-recover/report){:target="_blank" rel="noopener noreferrer"} and contact [IDCARE](https://www.idcare.org/){:target="_blank" rel="noopener noreferrer"} (1800 595 160), Australia's free identity and cyber support service.
 - **Report scam contact to [Scamwatch](https://www.scamwatch.gov.au/report-a-scam){:target="_blank" rel="noopener noreferrer"}.**
 
-## The lesson for North Queensland organisations
+## The lesson for regional Queensland organisations
 
 Two things in this listing apply well beyond hearing care.
 
@@ -98,7 +99,7 @@ ASD's Australian Cyber Security Centre publishes the [Essential Eight](https://w
 
 If your organisation wants an independent, practical look at where client data is held, who can export it, and how well staff and helpdesk processes stand up to a convincing phone call, [Suburban Secure works with organisations in Townsville](https://suburbansecure.au/cyber-security-townsville/){:target="_blank" rel="noopener noreferrer"} and [Cairns](https://suburbansecure.au/cyber-security-cairns/){:target="_blank" rel="noopener noreferrer"} on identity and access, Microsoft 365 hygiene, vendor access, logging and incident readiness. The review is designed as an independent second opinion: the findings belong to the organisation, and the organisation chooses who acts on them.
 
-The accurate headline for now is narrow. A group first tracked on 6 December has named a national hearing provider with centres in Townsville, Cairns and Mackay, and claims to hold appointment, funding and children's clinical records. Hearing Australia has not commented publicly, and nothing yet shows that anyone in North Queensland is affected. This entry will be updated if that changes.
+The accurate headline for now is narrow. A group first tracked on 6 December has named a national hearing provider with centres in Townsville, Cairns, Mackay and Rockhampton, and claims to hold appointment, funding and children's clinical records. Hearing Australia has not commented publicly, and nothing yet shows that anyone in North or Central Queensland is affected. This entry will be updated if that changes.
 
 ---
 
@@ -129,6 +130,8 @@ Healthdirect Australia. (n.d.). *Hearing Australia – Townsville*. Retrieved De
 Healthdirect Australia. (n.d.). *Hearing Australia – Cairns*. Retrieved December 17, 2026, from <https://www.healthdirect.gov.au/australian-health-services/healthcare-service/cairns-city-4870-qld/hearing-australia-cairns/hearing-clinic/67c3659d-a11e-79df-0886-e2b6f9323b36>
 
 Healthdirect Australia. (n.d.). *Hearing Australia – Mackay*. Retrieved December 17, 2026, from <https://www.healthdirect.gov.au/australian-health-services/healthcare-service/mackay-4740-qld/hearing-australia-mackay/hearing-clinic/eb6a17a6-db72-da0f-029d-60ace1f0ce57>
+
+Healthdirect Australia. (n.d.). *Hearing Australia – Rockhampton*. Retrieved December 17, 2026, from <https://www.healthdirect.gov.au/australian-health-services/healthcare-service/berserker-4701-qld/hearing-australia-rockhampton/hearing-clinic/58db8b81-1bbc-2a58-d445-1666039a8f28>
 
 Office of the Australian Information Commissioner. (n.d.). *Notifiable data breaches*. <https://www.oaic.gov.au/privacy/notifiable-data-breaches>
 
