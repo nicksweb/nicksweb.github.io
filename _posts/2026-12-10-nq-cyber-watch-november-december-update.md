@@ -56,7 +56,7 @@ These details come from the [ABC's rolling report](https://www.abc.net.au/news/2
 
 <figure class="my-4">
   <a href="https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302">
-    <img src="{{ '/assets/images/abc-cyber-attacks-live-recap-2026-12-10.png' | relative_url }}" alt="ABC News live-blog headline and recap covering Australian cyber incidents, service shutdowns and a Microsoft vulnerability on 10 December 2026." width="1651" height="1280" loading="lazy" class="w-100 normal">
+    <img src="{{ '/assets/images/abc-cyber-attacks-live-recap-2026-12-10.png' | relative_url }}" alt="ABC News live-blog headline and recap covering Australian cyber incidents, service shutdowns and a Microsoft vulnerability on 10 December 2026." width="1651" height="1280" class="w-100 normal">
   </a>
   <figcaption class="text-muted small">ABC News' 10 December rolling coverage, captured for this update. Screenshot: ABC News. The recap brings together announcements and developments, rather than establishing a shared attack date or cause. <a href="https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302">Read the original coverage</a>.</figcaption>
 </figure>
@@ -76,20 +76,20 @@ There was some recovery news too. Woolworths had restored some supply-chain syst
 The photographs below show what shoppers are seeing in a regional Woolworths during the disruption: handwritten produce signs and individual price stickers on groceries. There is something very familiar about going back to pen and paper, but it also brings the story down to the shop floor, where staff are keeping things moving and customers are trying to get their shopping done.
 
 <figure class="my-4">
-  <img src="{{ '/assets/images/woolworths-back-to-basics-img-5174.jpg' | relative_url }}" alt="Cucumbers and cherry tomatoes displayed with handwritten yellow price signs in a Woolworths produce section." width="4032" height="3024" loading="lazy" class="w-100 normal">
+  <img src="{{ '/assets/images/woolworths-back-to-basics-img-5174.jpg' | relative_url }}" alt="Cucumbers and cherry tomatoes displayed with handwritten yellow price signs in a Woolworths produce section." width="4032" height="3024" class="w-100 normal">
   <figcaption class="text-muted small">Handwritten prices beside the produce display. Regional store photograph supplied for this update.</figcaption>
 </figure>
 
 <div class="row g-3 my-4">
   <div class="col-md-6">
     <figure>
-      <img src="{{ '/assets/images/woolworths-back-to-basics-img-5175.jpg' | relative_url }}" alt="Packs of small carrots carrying individual handwritten yellow price stickers." width="3024" height="4032" loading="lazy" class="w-100 normal">
+      <img src="{{ '/assets/images/woolworths-back-to-basics-img-5175.jpg' | relative_url }}" alt="Packs of small carrots carrying individual handwritten yellow price stickers." width="3024" height="4032" class="w-100 normal">
       <figcaption class="text-muted small">Individual handwritten stickers on packs of carrots.</figcaption>
     </figure>
   </div>
   <div class="col-md-6">
     <figure>
-      <img src="{{ '/assets/images/woolworths-back-to-basics-img-5176.jpg' | relative_url }}" alt="Groceries in a shopping trolley, including prepared meals and dairy snacks with handwritten price stickers." width="3024" height="4032" loading="lazy" class="w-100 normal">
+      <img src="{{ '/assets/images/woolworths-back-to-basics-img-5176.jpg' | relative_url }}" alt="Groceries in a shopping trolley, including prepared meals and dairy snacks with handwritten price stickers." width="3024" height="4032" class="w-100 normal">
       <figcaption class="text-muted small">The same manual pricing visible on groceries in a shopping trolley.</figcaption>
     </figure>
   </div>

@@ -715,7 +715,7 @@ const CONFIG = {
         <div class="rule"><b>Report fast — even if you clicked</b><span>Minutes matter. Nobody gets in trouble for reporting; the damage comes from waiting.</span></div>
         <div class="rule"><b>Don't plug in, don't install</b><span>Found devices, "free" software and remote-support tools go through {it} — always.</span></div>
       </div>
-      <div class="contact"><span class="ic">📣</span><div><b>Something feel off? Report it to {it}</b><span><a href="mailto:{report}">{report}</a> · {phone}</span><br><span>Use the "Report phishing" button in Outlook if you have one. Outside the workplace: report scams to Scamwatch and cybercrime to ReportCyber (cyber.gov.au).</span></div></div>
+      <div class="contact"><span class="ic">📣</span><div><b>Something feel off? Report it to {it}</b><span><!-- Reporting address is substituted from CONFIG by the client-side template renderer. --><a href="mailto:{report}" data-proofer-ignore>{report}</a> · {phone}</span><br><span>Use the "Report phishing" button in Outlook if you have one. Outside the workplace: report scams to Scamwatch and cybercrime to ReportCyber (cyber.gov.au).</span></div></div>
       <div class="card" style="margin-top:22px" id="reportQ"></div>
       <div class="modfoot"><span class="why" data-why>Answer the question to continue.</span><button class="btn" data-next disabled>Go to the final check →</button></div>
     </section>
