@@ -5,7 +5,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 webroot="${NICKOSULLIVAN_WEBROOT:-/var/www/html/nickosullivan.id.au}"
 backup_root="${NICKOSULLIVAN_BACKUP_ROOT:-/var/www/html/backups}"
 commit_message=""
-push_after=false
+push_after=true
 skip_commit=false
 skip_publish=false
 trigger_pages=false
@@ -15,11 +15,13 @@ usage() {
 Usage: bin/publish-local [options]
 
 Builds the Jekyll site, publishes _site and the version-controlled Apache
-configuration to the local webroot, and optionally commits/pushes source changes.
+configuration to the local webroot, then commits source changes and pushes them
+to origin/main (use --no-push to skip the push).
 
 Options:
   -m, --message "Text"   Commit message for source changes.
-  --push                 Push committed source changes to origin/main.
+  --push                 Push to origin/main (the default; kept for old commands).
+  --no-push              Commit locally but do not push to GitHub.
   --trigger-pages        Create an empty commit to trigger GitHub Actions.
   --skip-commit          Build and publish only.
   --skip-publish         Build and commit/push only.
@@ -39,6 +41,10 @@ while (($#)); do
       ;;
     --push)
       push_after=true
+      shift
+      ;;
+    --no-push)
+      push_after=false
       shift
       ;;
     --trigger-pages)
