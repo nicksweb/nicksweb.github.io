@@ -17,7 +17,7 @@ image:
 
 The Federal Government’s [26 December announcement](https://minister.homeaffairs.gov.au/TonyBurke/Pages/australian-government-strengthens-business-cyber-security.aspx) commits up to **$1.2 million across two industry partnerships** to improve business cyber security. For Townsville and North Queensland, the question is how that support will reach local organisations and help them make practical changes.
 
-This entry in **North Queensland Cyber Watch** examines the published commitments and the regional delivery questions I’ll be putting to stakeholders.
+This entry in **North Queensland Cyber Watch** examines the published commitments and the regional delivery questions they raise.
 
 ## What the government and industry have said
 
@@ -37,7 +37,7 @@ COSBOA chief executive **Skye Cappuccio** welcomed the support in its [26 Decemb
 
 > We welcome the Federal Government’s additional support for small businesses at a time when cyber security is an increasing concern.
 
-COSBOA says it will work through member organisations to make support relevant to running a small business. These are published statements, rather than responses to enquiries from this site.
+COSBOA says it will work through member organisations to make support relevant to running a small business.
 
 ## Queensland businesses have identified the difficulty
 
@@ -61,7 +61,7 @@ My practical question is what happens after training. Who helps configure accoun
 
 An online workshop can explain a task, but an owner may still need time, expertise and money to complete it. Regional delivery should account for that next step, including how assistance works with an organisation’s existing IT provider.
 
-I’ll be asking whether support includes individual implementation help, whether businesses outside membership networks can participate, and how outcomes will be measured beyond attendance. Follow-up could establish whether agreed actions were completed and what prevented unfinished work, without publishing participants’ security gaps.
+Key delivery questions include whether support covers individual implementation help, whether businesses outside membership networks can participate, and how outcomes will be measured beyond attendance. An evaluation could establish whether agreed actions were completed and what prevented unfinished work, without publishing participants’ security gaps.
 
 ## Existing help and the next questions
 
@@ -69,8 +69,6 @@ The [Small Business Cyber Resilience Service](https://business.gov.au/expertise-
 
 My [companion CyberSmart article](/posts/cybersmart-townsville-small-business-suppliers/) examines the proposed certification framework and its potential relevance to local suppliers.
 
-Over the coming weeks, I’ll seek comment from **Townsville Chamber, Business Chamber Queensland, Phillip Thompson, Townsville Enterprise and the government**, alongside local businesses and community organisations.
+As a Townsville-based independent technical and cyber security commentator, I want to examine how national policy translates into local outcomes. This builds on my [regional incident tracker](/cyber-security/incident-tracker/) and [WIN News commentary](/posts/win-news-cyber-security-townsville-it-support-scams/).
 
-As a Townsville-based independent technical and cyber security commentator, I want to examine how national policy translates into local outcomes. This builds on my [regional incident tracker](/cyber-security/incident-tracker/) and [WIN News commentary](/posts/win-news-cyber-security-townsville-it-support-scams/). I plan to publish stakeholders’ perspectives in follow-up coverage.
-
-*Sources checked on 27 December 2026. Outreach is planned. I write personally and also provide commercial IT and cyber security services through Suburban Australia and Suburban Secure.*
+*Sources checked on 27 December 2026. I write personally and also provide commercial IT and cyber security services through Suburban Australia and Suburban Secure.*

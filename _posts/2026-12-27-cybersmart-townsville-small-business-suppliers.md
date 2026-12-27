@@ -29,7 +29,7 @@ That is a design objective, not a published certification price.
 
 At the **25 August 2026 CyberSmart town hall**, **Daniel Phillips**, introduced as Director of Cyber Resilience, said standards, costs and accreditation arrangements were still being considered. The [transcript](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/strategy/horizon-2) records the position at that briefing; it does not establish that every detail remained unchanged in December.
 
-I’ll be asking what has been settled since and when businesses can see the final requirements and costs.
+Businesses need clarity on what has been settled since and when the final requirements and costs will be available.
 
 ## Voluntary certification and customer expectations
 
@@ -59,7 +59,7 @@ A low assessment fee would not resolve the cost of replacing an unsupported syst
 
 Regional access matters too. Businesses need to know where they can obtain qualified help and how that work fits around existing providers and operations.
 
-I’ll seek comment from Townsville’s business and Defence industry stakeholders, elected representatives and government on:
+For regional suppliers, four practical questions remain:
 
 - What will assessment, renewal and implementation cost?
 - How will existing certifications and customer requirements be recognised?
@@ -74,6 +74,6 @@ My practical suggestion is to document essential systems, administrative access,
 
 Eligible businesses can seek advice through the [Small Business Cyber Resilience Service](https://business.gov.au/expertise-and-advice/small-business-cyber-resilience-service). My [companion funding article](/posts/north-queensland-cyber-security-funding-december-2026/) examines whether national support will help organisations carry out the underlying work.
 
-Through **North Queensland Cyber Watch**, I want regional experience included in this discussion. A useful outcome would let local suppliers strengthen their security and demonstrate it at a manageable cost.
+For North Queensland suppliers, a useful outcome would mean being able to strengthen their security and demonstrate it at a manageable cost.
 
-*Sources checked on 27 December 2026; earlier proposals are dated separately. Outreach is planned. I write personally and also provide commercial services through Suburban Australia and Suburban Secure.*
+*Sources checked on 27 December 2026; earlier proposals are dated separately. I write personally and also provide commercial services through Suburban Australia and Suburban Secure.*
