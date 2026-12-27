@@ -2,6 +2,8 @@
 
 Prepared 27 December 2026 for the two companion Cyber Watch articles. The user authorised publication of both after requesting greater depth, direct statements and descriptive inline source links. Stakeholder enquiries remain drafts outside this repository; no enquiries have been sent.
 
+Subsequent editorial direction: aim for approximately 800 words per story. Both articles were condensed accordingly, retaining the attributed quotations, dated evidence, regional questions, source links and image credit.
+
 ## Editorial basis
 
 The funding article reports the Boxing Day announcements and then develops the author's regional delivery questions. The CyberSmart article distinguishes the December launch announcement from the earlier design documents and August town hall. Practical examples are explicitly illustrative, and proposed evaluation measures are the author's suggestions.
