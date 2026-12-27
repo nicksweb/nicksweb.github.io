@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""Find and add Unsplash photos to this Jekyll site.
+
+  bin/unsplash search "laptop security" [-n 10] [--orientation landscape|portrait|squarish|any]
+  bin/unsplash get <photo id or unsplash.com URL> [--name file-stem] [--width 1600] [--force]
+
+`get` downloads the photo into the site's image folder, notifies Unsplash of the
+download (required by the API terms), and prints front matter and a credit
+line in this site's format, ready to paste into a post.
+
+The Access Key is read from $UNSPLASH_ACCESS_KEY or ~/.config/unsplash/env.
+Never commit the key. The same script is copied into each site's bin/;
+it detects the site's conventions from the repo it is run in.
+"""
+
+import argparse
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+API = "https://api.unsplash.com"
+CONFIG = Path.home() / ".config" / "unsplash" / "env"
+REPO = Path(__file__).resolve().parent.parent
+
+
+def load_config():
+    cfg = {}
+    if CONFIG.exists():
+        for line in CONFIG.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                cfg[k.strip()] = v.strip().strip('"').strip("'")
+    for k in ("UNSPLASH_ACCESS_KEY", "UNSPLASH_UTM_SOURCE"):
+        if os.environ.get(k):
+            cfg[k] = os.environ[k]
+    if not cfg.get("UNSPLASH_ACCESS_KEY"):
+        sys.exit(f"No Unsplash Access Key: set UNSPLASH_ACCESS_KEY or add it to {CONFIG}")
+    cfg.setdefault("UNSPLASH_UTM_SOURCE", "unsplash")
+    return cfg
+
+
+def api_get(url, key):
+    req = urllib.request.Request(url, headers={
+        "Authorization": f"Client-ID {key}",
+        "Accept-Version": "v1",
+        "User-Agent": "jekyll-unsplash-helper",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            left = r.headers.get("X-Ratelimit-Remaining")
+            if left is not None:
+                print(f"(Unsplash API requests left this hour: {left})", file=sys.stderr)
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")[:300]
+        hint = {401: "Access Key rejected", 403: "rate limit reached or key not permitted",
+                404: "photo not found"}.get(e.code, "")
+        sys.exit(f"Unsplash API error {e.code} {hint}: {body}")
+
+
+def site_conventions():
+    """Work out where images go and how credits are written on this site."""
+    assets = REPO / "assets"
+    if (assets / "images").is_dir() or not (assets / "photos").is_dir():
+        img_dir = assets / "images"
+    else:
+        img_dir = assets / "photos"
+    layout = REPO / "_layouts" / "post.html"
+    style = "hero" if layout.exists() and "hero_image" in layout.read_text(errors="ignore") else "markdown"
+    # Follow the newest post that has an Unsplash credit link.
+    new_tab = False
+    for p in sorted((REPO / "_posts").glob("*.md"), reverse=True):
+        credit = next((l for l in p.read_text(errors="ignore").splitlines()
+                       if "unsplash.com/@" in l), None)
+        if credit:
+            new_tab = '{:target="_blank"' in credit
+            break
+    return img_dir, style, new_tab
+
+
+def photo_id(ref):
+    """Accept a bare id, or any unsplash.com/photos/... URL (slugged or not)."""
+    ref = ref.strip()
+    if "/" not in ref:
+        return ref
+    path = urllib.parse.urlparse(ref).path.strip("/").split("/")
+    seg = path[path.index("photos") + 1] if "photos" in path else path[-1]
+    # Slugged URLs look like "description-words-<11 char id>"
+    if len(seg) > 11 and seg[-12] == "-":
+        return seg[-11:]
+    return seg
+
+
+def slugify(text, words=6):
+    text = re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
+    return "-".join(text.split("-")[:words])
+
+
+def utm(url, source):
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}utm_source={source}&utm_medium=referral&utm_content=creditCopyText"
+
+
+def cmd_search(args, cfg):
+    q = {"query": args.query, "per_page": args.n, "content_filter": "high"}
+    if args.orientation != "any":
+        q["orientation"] = args.orientation
+    data = api_get(f"{API}/search/photos?{urllib.parse.urlencode(q)}", cfg["UNSPLASH_ACCESS_KEY"])
+    print(f"{data.get('total', 0)} results for {args.query!r}\n")
+    for i, p in enumerate(data.get("results", []), 1):
+        desc = p.get("alt_description") or p.get("description") or ""
+        print(f"{i:2}. {p['id']}  {p['width']}x{p['height']}  by {p['user']['name']}")
+        print(f"    {desc}")
+        print(f"    {p['links']['html']}\n")
+    print("Add one with: bin/unsplash get <id>")
+
+
+def cmd_get(args, cfg):
+    key = cfg["UNSPLASH_ACCESS_KEY"]
+    pid = photo_id(args.photo)
+    p = api_get(f"{API}/photos/{urllib.parse.quote(pid)}", key)
+    img_dir, style, new_tab = site_conventions()
+
+    name = p["user"]["name"].strip()
+    desc = p.get("alt_description") or p.get("description") or ""
+    stem = args.name or "-".join(filter(None, [slugify(name, 3), slugify(desc), p["id"], "unsplash"]))
+    dest = img_dir / f"{stem}.jpg"
+    if dest.exists() and not args.force:
+        sys.exit(f"{dest.relative_to(REPO)} already exists (use --force to replace)")
+
+    # Required by the API guidelines whenever a photo is downloaded.
+    api_get(p["links"]["download_location"], key)
+
+    raw = p["urls"]["raw"]
+    img_url = f"{raw}{'&' if '?' in raw else '?'}" + urllib.parse.urlencode(
+        {"w": args.width, "fm": "jpg", "q": 80, "fit": "max"})
+    img_dir.mkdir(parents=True, exist_ok=True)
+    req = urllib.request.Request(img_url, headers={"User-Agent": "jekyll-unsplash-helper"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        dest.write_bytes(r.read())
+
+    web = "/" + dest.relative_to(REPO).as_posix()
+    alt = (desc[:1].upper() + desc[1:]) if desc else "TODO: describe the image"
+    src = cfg["UNSPLASH_UTM_SOURCE"]
+    profile = utm(p["user"]["links"]["html"], src)
+    page = utm(p["links"]["html"], src)
+
+    print(f"Saved {dest.relative_to(REPO)} ({dest.stat().st_size // 1024} KB)", file=sys.stderr)
+    print(f"Photo by {name}: {p['links']['html']}\n", file=sys.stderr)
+    print("# Front matter (review the alt text and write it for the post):")
+    if style == "hero":
+        print(f"image: {web}")
+        print("hero_image:")
+        print(f"  src: {web}")
+        print(f"  alt: {json.dumps(alt)}")
+        print(f"  caption: {json.dumps(f'Photo by {name} on Unsplash.')}")
+    else:
+        attrs = '{:target="_blank" rel="noopener noreferrer"}' if new_tab else ""
+        print("image:")
+        print(f"  path: {web}")
+        print(f"  alt: {json.dumps(alt)}")
+        print("\n# Credit line (first line of the post body):")
+        print(f"*Photo by [{name}]({profile}){attrs} on [Unsplash]({page}){attrs}.*")
+    print(f"\n# Image notes: Unsplash photo `{p['id']}` by {name}; {p['links']['html']}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("search", help="search Unsplash photos")
+    s.add_argument("query")
+    s.add_argument("-n", type=int, default=10, help="results to show (max 30)")
+    s.add_argument("--orientation", default="landscape",
+                   choices=["landscape", "portrait", "squarish", "any"])
+    g = sub.add_parser("get", help="download a photo and print front matter and credit")
+    g.add_argument("photo", help="photo id or unsplash.com photo URL")
+    g.add_argument("--name", help="file name stem (default: photographer-description-id-unsplash)")
+    g.add_argument("--width", type=int, default=1600, help="image width in px (default 1600)")
+    g.add_argument("--force", action="store_true", help="replace an existing file")
+    args = ap.parse_args()
+    cfg = load_config()
+    {"search": cmd_search, "get": cmd_get}[args.cmd](args, cfg)
+
+
+if __name__ == "__main__":
+    main()
