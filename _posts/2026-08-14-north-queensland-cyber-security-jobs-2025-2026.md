@@ -20,6 +20,8 @@ The short answer is that the market is considerably smaller than Brisbane, Sydne
 
 This is not an exhaustive list. Advertisements disappear quickly after closing and historical job-board data is imperfect. These are some of the more interesting and representative positions I could verify across Townsville, Cairns and Mackay.
 
+**Update — 27 December 2026:** Aptissio has advertised a Principal Infrastructure and Cyber Security Lead in Aitkenvale at **$210,000–$260,000 per year**, listed as hybrid and Contract/Temp. [Read the December follow-up]({% post_url 2026-12-27-townsville-cyber-security-role-260000-aptissio %}) for the advertisement, screenshot and discussion of its senior infrastructure and OT requirements. Superannuation treatment and contract duration are not specified in the supplied copy; this is a separate contract example, not a revision of the earlier permanent-role salary figures.
+
 ## Some of the standout jobs I found
 
 | Employer | Role | Location | Advertised base salary |

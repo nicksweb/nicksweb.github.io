@@ -10,6 +10,9 @@ image:
   alt: "Wooden letter tiles spelling CYBERSEC on a table"
 ---
 
+**Update — 27 December 2026:** [My latest Townsville careers story]({% post_url 2026-12-27-townsville-cyber-security-role-260000-aptissio %}) examines Aptissio's Principal Infrastructure and Cyber Security Lead advertisement in Aitkenvale, with an advertised **$210,000–$260,000 annual range** and hybrid Contract/Temp classification. The October advertisements below are retained as historical examples; their stated application deadlines have passed.
+
+
 In August, I [looked at cyber security jobs advertised across North Queensland during 2025 and 2026]({% post_url 2026-08-14-north-queensland-cyber-security-jobs-2025-2026 %}). The market I found was small, but there were real opportunities in security operations, governance, identity and infrastructure.
 
 This follow-up has a practical purpose: to highlight two recent Townsville advertisements, explain where they fit into a cyber security career, and consider what would make it easier to keep building that career locally.
