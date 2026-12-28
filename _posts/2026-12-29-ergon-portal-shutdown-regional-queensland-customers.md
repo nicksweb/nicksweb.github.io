@@ -25,7 +25,33 @@ In the screenshots supplied for this story, one customer says usage notification
 
 These are individual customer accounts, rather than independently verified faults in each service. But they show the confusion people are trying to navigate.
 
+<div class="row g-3 my-4">
+  <div class="col-md-6">
+    <figure>
+      <a href="{{ '/assets/images/ergon-townsville-usage-alerts-bills.jpg' | relative_url }}">
+        <img src="{{ '/assets/images/ergon-townsville-usage-alerts-bills.jpg' | relative_url }}" alt="Supplied Facebook comments describing usage alerts arriving while My Account is unavailable, difficulty retrieving bills and paying through BPAY." width="1170" height="1776" loading="lazy" class="w-100 normal">
+      </a>
+      <figcaption class="text-muted small">Customers describe usage alerts and difficulty accessing bills. Screenshot supplied from the Everything Townsville discussion; individual experiences have not been independently verified. Select the image to view it full size.</figcaption>
+    </figure>
+  </div>
+  <div class="col-md-6">
+    <figure>
+      <a href="{{ '/assets/images/ergon-townsville-meter-readings-payments.jpg' | relative_url }}">
+        <img src="{{ '/assets/images/ergon-townsville-meter-readings-payments.jpg' | relative_url }}" alt="Supplied Facebook comments discussing BPAY, uncertain portal access and being asked to submit a meter reading online while unable to log in." width="1170" height="1954" loading="lazy" class="w-100 normal">
+      </a>
+      <figcaption class="text-muted small">The discussion includes a reported problem submitting a meter reading and suggestions about payment options. Screenshot supplied; comments are customer accounts, not official service advice.</figcaption>
+    </figure>
+  </div>
+</div>
+
 The Ergon notice captured in the discussion gives a reason for the closure: My Account had been temporarily taken offline to safeguard systems amid escalating global cyber security risks. It describes the action as precautionary and says customers will be told when access returns.
+
+<figure class="my-4 mx-auto" style="max-width: 560px;">
+  <a href="{{ '/assets/images/ergon-townsville-my-account-offline-notice.jpg' | relative_url }}">
+    <img src="{{ '/assets/images/ergon-townsville-my-account-offline-notice.jpg' | relative_url }}" alt="Everything Townsville post containing Ergon's My Account offline notice, which describes the closure as a precaution to safeguard systems and customer privacy." width="1170" height="2134" loading="lazy" class="w-100 normal">
+  </a>
+  <figcaption class="text-muted small">Ergon’s My Account offline notice, captured in a customer screenshot shared in the Everything Townsville discussion. The screenshot records the notice at capture time, rather than live portal status.</figcaption>
+</figure>
 
 The disruption also extends beyond household accounts. Ergon Energy Network and Energex say their Electrical Partner, Customer Self Service and Retailer portals have been taken offline as a precaution. Their published notice says the electricity network is unaffected and there is no indication that personal information held in those portals has been compromised. [Ergon’s disruption notice](https://www.ergon.com.au/network/temporary-disruption).
 
@@ -48,6 +74,25 @@ Calling Ergon the sole supplier of every electrical service outside south-east Q
 For those customers, reliable account access and clear alternatives matter.
 
 The Facebook discussion contains conflicting suggestions about when the portal reopens. Some commenters say business hours; others give different times or suggest waiting until after a public holiday. Those comments don’t establish an official access schedule.
+
+<div class="row g-3 my-4">
+  <div class="col-md-6">
+    <figure>
+      <a href="{{ '/assets/images/ergon-townsville-unverified-access-comments.jpg' | relative_url }}">
+        <img src="{{ '/assets/images/ergon-townsville-unverified-access-comments.jpg' | relative_url }}" alt="Supplied Facebook comments offering different explanations for portal access restrictions, including an unverified claim of a hack." width="1170" height="1967" loading="lazy" class="w-100 normal">
+      </a>
+      <figcaption class="text-muted small">Conflicting explanations circulating in the discussion. The comment alleging a hack is unverified; the published Ergon notice describes a precautionary shutdown. Screenshot supplied.</figcaption>
+    </figure>
+  </div>
+  <div class="col-md-6">
+    <figure>
+      <a href="{{ '/assets/images/ergon-townsville-business-hours-comments.png' | relative_url }}">
+        <img src="{{ '/assets/images/ergon-townsville-business-hours-comments.png' | relative_url }}" alt="Supplied Everything Townsville comments suggesting business-hours access and reopening after public holidays, without an official schedule." width="1170" height="2532" loading="lazy" class="w-100 normal">
+      </a>
+      <figcaption class="text-muted small">Customers try to work out when access might return. These suggested hours have not been independently confirmed and should not be treated as Ergon’s official schedule. Screenshot supplied.</figcaption>
+    </figure>
+  </div>
+</div>
 
 Customers shouldn’t have to piece one together from a Facebook thread.
 
