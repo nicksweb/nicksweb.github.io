@@ -19,6 +19,8 @@ For North Queensland this matters more than the Brisbane-centred coverage sugges
 
 > **Updated 27 December 2026:** When I rechecked on 27 December, I could find no report that the portals had been restored. The most recent coverage, [pv magazine's 22 December report](https://www.pv-magazine.com/2026/12/22/australian-utilities-take-online-portals-offline-amid-cyber-risks/){:target="_blank" rel="noopener noreferrer"}, still described them as offline with no timeline for their return, and the [InfoDynamics notice](https://www.infodynamics.com.au/){:target="_blank" rel="noopener noreferrer"} was unchanged. Energy Queensland's own notice pages could not be loaded for that check, so confirm the current status on [Ergon's notice](https://www.ergon.com.au/network/temporary-disruption){:target="_blank" rel="noopener noreferrer"} before relying on it. This post was drafted on 23 December 2026, and the checks below are dated accordingly.
 
+> **Follow-up, 29 December 2026:** [Ergon’s portal shutdown leaves regional Queensland customers chasing answers](/posts/ergon-portal-shutdown-regional-queensland-customers/) looks at customer reports from the Everything Townsville discussion, with supplied screenshots, payment alternatives and the need for clearer communication about account access.
+
 ## What has been reported
 
 Ergon Energy Network's [temporary disruption notice](https://www.ergon.com.au/network/temporary-disruption){:target="_blank" rel="noopener noreferrer"} says:
