@@ -5,7 +5,7 @@ sitemap: false
 ---
 # Nicholas O'Sullivan
 
-> Nicholas “Nick” O'Sullivan provides IT and cyber security consulting in Townsville and North Queensland through Suburban Australia and Suburban Secure. He also writes about technology leadership, infrastructure, education technology, cloud governance and regional technology issues.
+> Nicholas “Nick” O'Sullivan is a Townsville-based IT consultant, cyber security strategist and commentator. He provides consulting through Suburban Australia and Suburban Secure, writes about technology and regional cyber readiness, and welcomes speaking and media enquiries.
 
 This is Nick's professional website, consultancy contact point and article collection. The canonical website is {{ '/' | absolute_url }}; nicksweb.github.io is its GitHub Pages mirror. Nick O'Sullivan, Nick OSullivan and Nicholas OSullivan refer to the same person here. The About page is the primary source for his biography, qualifications and professional development.
 
@@ -41,7 +41,7 @@ Articles express Nick's own views. Organisations discussed in incident coverage 
 - [Mackay guide]({{ '/cyber-security/mackay/' | absolute_url }}): Industrial dependencies, sugar, supplier access and operational resilience.
 - [Rockhampton guide]({{ '/cyber-security/rockhampton/' | absolute_url }}): Central Queensland services, capability and evidence gaps.
 - [Regional incident tracker]({{ '/cyber-security/incident-tracker/' | absolute_url }}): Sourced historical evidence snapshots; distinguishes confirmed incidents, reporting and claims. Not an incident census or city risk ranking.
-- [Media and commentary]({{ '/media/' | absolute_url }}): Biographies, areas of commentary, research and contact information.
+- [Media & Speaking]({{ '/media/' | absolute_url }}): Cyber security speaking topics, the WIN News interview, selected writing, biographies, photograph and booking enquiries. Nick welcomes talks, panels, podcasts and interviews; the page distinguishes published appearances from formats available for enquiry.
 
 ## Related businesses and projects
 

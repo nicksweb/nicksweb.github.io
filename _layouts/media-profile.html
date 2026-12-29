@@ -1,0 +1,26 @@
+---
+layout: default
+---
+
+<article class="px-1 media-profile">
+  <header class="speaker-intro">
+    <div>
+      <p class="speaker-eyebrow">Nicholas “Nick” O'Sullivan · Townsville</p>
+      <h1>{{ page.heading }}</h1>
+      <p class="lead">Helping people understand cyber risk and make informed decisions.</p>
+      <p>Practical IT experience. A background in journalism. A North Queensland perspective.</p>
+      <div class="consulting-actions my-4">
+        <a class="btn btn-primary" href="#media-enquiries">Speaking &amp; media enquiries</a>
+        <a class="btn btn-outline-primary" href="#watch-nick">Watch Nick on WIN News</a>
+      </div>
+    </div>
+    <div class="speaker-portrait">
+      <img src="{{ '/assets/images/nos24.jpg' | relative_url }}" alt="Nicholas ‘Nick’ O'Sullivan" width="400" height="400" class="normal">
+    </div>
+  </header>
+  <div class="content consulting-page">
+    {{ content }}
+  </div>
+</article>
+
+<script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>

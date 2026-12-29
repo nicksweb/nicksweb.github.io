@@ -1,6 +1,6 @@
 ---
 title: About Nicholas “Nick” O'Sullivan
-description: About Nicholas “Nick” O'Sullivan, a Townsville IT and cyber security professional with experience in infrastructure, cloud platforms and education technology.
+description: Meet Nicholas “Nick” O'Sullivan, a Townsville IT consultant and cyber security strategist bringing practical technology experience to speaking, writing and commentary.
 keywords: [Nicholas O'Sullivan, Nick O'Sullivan, Nicholas O'Sullivan Townsville, Nick O'Sullivan Townsville, Townsville IT leader, IT manager, cyber security, education technology, cloud infrastructure]
 icon: fas fa-user
 order: 1
@@ -52,7 +52,13 @@ I write about technology, education and the Townsville community. [Browse my art
 
 I also share technical videos on [TechnologyLowdown](https://www.youtube.com/TechnologyLowdown). My earlier sports reporting and cycling writing appears on [The Roar](https://www.theroar.com.au/author/nicksweb/).
 
-For interviews or an event biography, see my [media and commentary profile](/media/). You can also find me on [About.me](https://about.me/nicholasosullivan).
+## Cyber security strategy, speaking and commentary
+
+I bring that practical IT experience and journalism background to helping people understand cyber risk. My focus is on the decisions behind the technology: what needs protecting, which improvements deserve attention and how an organisation prepares for disruption.
+
+I regularly discuss cyber readiness, governance and regional capability through my writing and commentary. I welcome enquiries for talks, panels, podcast conversations and media interviews. My [Media & Speaking page](/media/) includes suggested topics, my WIN News interview, biographies and booking enquiries.
+
+You can also find me on [About.me](https://about.me/nicholasosullivan).
 
 ## Get in touch
 

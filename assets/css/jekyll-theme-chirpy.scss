@@ -271,3 +271,103 @@ article header img.preview-img.contain-image {
   gap: 0.5rem 1.25rem;
   margin: 1rem 0;
 }
+
+/* Media profile uses the site's colours in both light and dark modes. */
+.speaker-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11rem;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 0 2rem;
+  border-bottom: 1px solid var(--main-border-color);
+}
+
+.speaker-intro h1 {
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  line-height: 1.15;
+}
+
+.speaker-eyebrow {
+  color: var(--text-muted-color);
+  font-size: 0.95rem;
+}
+
+.speaker-portrait img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+.speaker-portrait .img-link {
+  display: block;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.speaker-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.speaker-topic {
+  padding: 1.25rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 0.75rem;
+  background: var(--card-bg);
+}
+
+.speaker-topic h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.speaker-topic p:last-child {
+  margin-bottom: 0;
+}
+
+.media-profile .content p {
+  text-align: left;
+}
+
+.media-profile [id] {
+  scroll-margin-top: 5rem;
+}
+
+.speaker-bio {
+  padding: 1rem 0;
+  border-top: 1px solid var(--main-border-color);
+  border-bottom: 1px solid var(--main-border-color);
+  margin-bottom: 1.5rem;
+}
+
+.speaker-bio summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.speaker-bio summary:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 4px;
+}
+
+.speaker-enquiries {
+  background: var(--card-bg);
+}
+
+@media (max-width: 767px) {
+  .speaker-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .speaker-portrait {
+    grid-row: 1;
+    width: 6.5rem;
+  }
+
+  .speaker-topic-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
